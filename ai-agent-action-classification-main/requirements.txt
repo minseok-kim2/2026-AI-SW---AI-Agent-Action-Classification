@@ -1,0 +1,2 @@
+# Uses DACON evaluation server preinstalled packages
+# torch, transformers, safetensors, pandas, numpy, scipy, scikit-learn, joblib
